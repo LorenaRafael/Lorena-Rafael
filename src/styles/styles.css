@@ -1,0 +1,586 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Great+Vibes&family=Updock&display=swap");
+
+* {
+    font-family: "Cinzel Decorative", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(src\images\fundo.png);
+}
+
+
+/* =====================================================
+   CARRINHO
+===================================================== */
+
+#cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -380px;
+    width: 360px;
+    height: 100vh;
+
+    background: white;
+
+    box-shadow: -8px 0 30px rgba(0, 0, 0, 0.12);
+
+    z-index: 2500;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: right 0.35s ease;
+}
+
+#cart-sidebar.open {
+    right: 0;
+}
+
+
+/* Cabeçalho */
+
+.cart-header {
+    padding: 22px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #eee;
+}
+
+.cart-header h2 {
+    font-family: "Cinzel Decorative", serif;
+    font-size: 1.1rem;
+}
+
+#close-cart {
+    font-size: 22px;
+    cursor: pointer;
+    color: #777;
+
+    transition: color 0.3s ease;
+}
+
+#close-cart:hover {
+    color: #d4a373;
+}
+
+
+/* Itens */
+
+#cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 18px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.cart-item span {
+    display: block;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.cart-item strong {
+    color: #d4a373;
+    font-size: 0.9rem;
+}
+
+.remove-item {
+    border: none;
+    background: none;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    color: #999;
+
+    transition: color 0.3s ease;
+}
+
+.remove-item:hover {
+    color: #d4a373;
+}
+
+
+/* Rodapé */
+
+.cart-footer {
+    padding: 20px;
+    border-top: 1px solid #eee;
+}
+
+.cart-footer p {
+    font-size: 1.1rem;
+    margin-bottom: 14px;
+}
+
+
+/* =====================================================
+   BOTÃO CONTINUAR
+===================================================== */
+
+#checkout {
+    width: 100%;
+
+    border: 1px solid #d4a373;
+    border-radius: 999px;
+
+    padding: 14px;
+
+    background: #d4a373;
+    color: white;
+
+    font-family: "Cinzel Decorative", serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.3s ease;
+}
+
+#checkout:hover {
+    background: transparent;
+    color: #d4a373;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(212, 163, 115, 0.2);
+}
+
+
+/* =====================================================
+   MODAL CHECKOUT
+===================================================== */
+
+#checkout-modal {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 4000;
+
+    padding: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* Caixa */
+
+.checkout-content {
+    background: white;
+
+    width: 100%;
+    max-width: 430px;
+
+    border-radius: 30px;
+
+    padding: 34px 28px;
+
+    text-align: center;
+
+    position: relative;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+
+/* Fechar */
+
+#close-checkout {
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    font-size: 22px;
+
+    color: #777;
+
+    cursor: pointer;
+
+    transition: color 0.3s ease;
+}
+
+#close-checkout:hover {
+    color: #d4a373;
+}
+
+
+/* Título */
+
+.checkout-content h2 {
+    font-family: "Cinzel Decorative", serif;
+
+    color: #2b2b2b;
+
+    margin-bottom: 8px;
+
+    font-size: 1.5rem;
+}
+
+
+/* Valor */
+
+#checkout-total {
+    font-family: "Cinzel Decorative", serif;
+
+    font-size: 3rem;
+
+    color: #d4a373;
+
+    margin: 10px 0 24px;
+}
+
+
+/* =====================================================
+   CAMPOS DO FORMULÁRIO
+===================================================== */
+
+#form-checkout {
+    margin-top: 10px;
+}
+
+
+/* Cada campo */
+
+#form-checkout > div > div {
+    margin-bottom: 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* Labels */
+
+#form-checkout label {
+    min-width: 95px;
+
+    text-align: right;
+
+    color: #555;
+
+    font-family: "Cinzel Decorative", serif;
+
+    font-size: 0.75rem;
+}
+
+
+/* Inputs */
+
+#form-checkout__payerFirstName,
+#form-checkout__payerLastName,
+#form-checkout__email,
+#form-checkout__identificationNumber {
+    flex: 1;
+
+    width: 100%;
+
+    padding: 9px 4px;
+
+    border: none;
+
+    border-bottom: 1px solid #c9a27b;
+
+    background: transparent;
+
+    outline: none;
+
+    color: #333;
+
+    font-family: Georgia, serif;
+
+    font-size: 14px;
+
+    transition:
+        border-color 0.3s ease,
+        padding 0.3s ease;
+}
+
+
+/* Foco */
+
+#form-checkout__payerFirstName:focus,
+#form-checkout__payerLastName:focus,
+#form-checkout__email:focus,
+#form-checkout__identificationNumber:focus {
+    border-bottom: 2px solid #d4a373;
+
+    padding-left: 8px;
+}
+
+
+/* Placeholder */
+
+#form-checkout input::placeholder {
+    color: #999;
+
+    font-family: Georgia, serif;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   BOTÃO GERAR PIX
+===================================================== */
+
+#form-checkout button[type="submit"] {
+    width: 100%;
+
+    max-width: 280px;
+
+    margin: 8px auto 10px;
+
+    display: block;
+
+    padding: 13px 25px;
+
+    border: 1px solid #d4a373;
+
+    border-radius: 999px;
+
+    background: #d4a373;
+
+    color: white;
+
+    font-family: "Cinzel Decorative", serif;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.3s ease;
+}
+
+
+#form-checkout button[type="submit"]:hover {
+    background: transparent;
+
+    color: #d4a373;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(212, 163, 115, 0.2);
+}
+
+
+#form-checkout button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+
+#form-checkout button[type="submit"]:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   QR CODE
+===================================================== */
+
+#pix-qrcode {
+    width: 240px;
+    height: 240px;
+
+    object-fit: contain;
+
+    margin: 0 auto 20px;
+
+    display: block;
+}
+
+
+/* =====================================================
+   PIX COPIA E COLA
+===================================================== */
+
+#pix-code {
+    width: 100%;
+
+    height: 90px;
+
+    border: 1px solid #d4a373;
+
+    border-radius: 14px;
+
+    padding: 12px;
+
+    resize: none;
+
+    font-family: monospace;
+
+    font-size: 0.8rem;
+
+    color: #555;
+
+    background: #fffaf5;
+
+    margin-bottom: 16px;
+
+    outline: none;
+}
+
+
+/* =====================================================
+   BOTÃO COPIAR PIX
+===================================================== */
+
+#copy-pix {
+    width: 100%;
+
+    border: 1px solid #d4a373;
+
+    border-radius: 999px;
+
+    padding: 13px;
+
+    background: transparent;
+
+    color: #d4a373;
+
+    font-family: "Cinzel Decorative", serif;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.2s ease;
+}
+
+
+#copy-pix:hover {
+    background: #d4a373;
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   MENSAGEM FINAL
+===================================================== */
+
+.obrigado {
+    margin-top: 18px;
+
+    color: #777;
+
+    font-family: "Cinzel Decorative", serif;
+
+    font-size: 0.75rem;
+
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   RESPONSIVO
+===================================================== */
+
+@media (max-width: 500px) {
+
+    #cart-sidebar {
+        width: 100%;
+        right: -100%;
+    }
+
+    .checkout-content {
+        max-width: 95%;
+
+        padding: 30px 20px;
+
+        border-radius: 25px;
+    }
+
+    .checkout-content h2 {
+        font-size: 1.2rem;
+    }
+
+    #checkout-total {
+        font-size: 2.6rem;
+    }
+
+    #pix-qrcode {
+        width: 200px;
+        height: 200px;
+    }
+
+    #form-checkout > div > div {
+        display: block;
+
+        text-align: left;
+    }
+
+    #form-checkout label {
+        display: block;
+
+        min-width: auto;
+
+        text-align: left;
+
+        margin-bottom: 4px;
+    }
+
+    #form-checkout__payerFirstName,
+    #form-checkout__payerLastName,
+    #form-checkout__identificationNumber {
+        width: 100%;
+    }
+}

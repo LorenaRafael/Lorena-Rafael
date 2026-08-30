@@ -1,0 +1,77 @@
+#info{
+.info-subtitulo {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-obs {
+    font-size: 0.95rem;
+    font-style: italic;
+    opacity: 0.8;
+    margin-top: 8px;
+}
+
+.hotel-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fdfaf6;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    margin: 15px 0;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.hotel-card img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.hotel-info {
+    text-align: left;
+}
+
+.hotel-info h4 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+.hotel-info p {
+    margin: 3px 0;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.hotel-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #b08d57;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    transition: opacity 0.2s;
+}
+
+.hotel-link:hover {
+    opacity: 0.7;
+}
+
+@media (max-width: 480px) {
+    .hotel-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+}

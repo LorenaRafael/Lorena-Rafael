@@ -1,0 +1,174 @@
+/* SEÇÃO PRESENTES */
+#presentes {
+    min-height: 100vh;
+    padding: 80px 5%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* CABEÇALHO */
+.presentes-topo {
+    position: relative;
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto 35px;
+}
+
+/* TÍTULO */
+.presente {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 3rem;
+    color: #2b2b2b;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* TEXTO DESCRITIVO */
+.presentes-topo h2,
+.presentes-topo p {
+    font-size: 1.0rem;
+    line-height: 0.5;
+    color: #444;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+/* CARRINHO */
+#cart-icon {
+    position: absolute;
+    top: 0;
+    right: -80px;
+
+    background: white;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+#cart-icon i {
+    font-size: 22px;
+    color: #d4a373;
+}
+
+#cart-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+
+    background: #e91e63;
+    color: white;
+
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+}
+
+/* GRID DOS PRESENTES */
+#dishes {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+}
+
+/* CARD */
+.dish {
+    background: white;
+    border-radius: 20px;
+    padding: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* IMAGEM */
+.dish img {
+    width: 100%;
+    aspect-ratio: 1/1;
+
+    object-fit: contain;
+    border-radius: 12px;
+
+    margin-bottom: 10px;
+}
+
+/* NOME */
+.dish h3 {
+    font-size: 16px;
+    color: #2b2b2b;
+    margin-bottom: 8px;
+}
+
+/* PREÇO */
+.dish p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+/* BOTÃO */
+.add-cart {
+    width: 100%;
+    padding: 10px;
+
+    border: none;
+    border-radius: 999px;
+
+    background: #d4a373;
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-cart:hover {
+    opacity: 0.9;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+    #dishes {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #cart-icon {
+        right: 0;
+    }
+}
+
+/* CELULAR */
+@media (max-width: 768px) {
+    .presente {
+        font-size: 2.2rem;
+    }
+
+    #dishes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #cart-icon {
+        position:relative;
+        top: 90px;
+        right: 20px;
+        z-index: 999;
+    }
+}

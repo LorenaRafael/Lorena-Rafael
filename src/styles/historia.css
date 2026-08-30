@@ -1,0 +1,84 @@
+#historia{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+}
+
+#cta{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Título */
+.comeco{
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 3rem;
+    color: #2b2b2b;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Cartão central */
+.card-promessas{
+    width: 100%;
+    max-width: 1000px;   /* ESSA é a mágica */
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(3px);
+    border: 1px solid rgba(212,196,168,0.35);
+    border-radius: 28px;
+    padding: 50px 50px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+/* Texto */
+.card-promessas p{
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: #3f3426;
+    text-align: center;
+    margin: 0;
+}
+
+/* Linhas delicadas */
+.linha{
+    width: 70px;
+    height: 1px;
+    background: #d7c7ad;
+    margin: 28px auto;
+}
+
+/* Último texto */
+.card-promessas .final{
+    font-size: 1.55rem;
+    color: #2f2518;
+}
+
+/* Mobile */
+@media (max-width: 768px){
+
+    .comeco{
+        font-size: 2rem;
+        margin-bottom: 28px;
+    }
+
+    .card-promessas{
+        max-width: 100%;
+        padding: 34px 24px;
+        border-radius: 22px;
+    }
+
+    .card-promessas p,
+    .card-promessas .final{
+        font-size: 1.22rem;
+        line-height: 1.7;
+    }
+
+    .linha{
+        margin: 22px auto;
+    }
+}

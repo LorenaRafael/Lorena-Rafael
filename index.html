@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/styles/styles.css">
+    <link rel="stylesheet" href="src/styles/header.css">
+    <link rel="stylesheet" href="src/styles/home.css">
+    <link rel="stylesheet" href="src/styles/presentes.css">
+    <link rel="stylesheet" href="src/styles/historia.css">
+    <link rel="stylesheet" href="src/styles/info.css">
+    <title>Lorena&Rafael</title>
+    <style>
+        body {
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+                url(src/images/fundo.png);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-heart" id="nav_logo">L&R</i>
+            <ul id="nav_list">
+                <li class="nav-item active"><a href="#home">Início</a></li>
+                <li class="nav-item"><a href="#historia">As nossas promessas</a></li>
+                <li class="nav-item"><a href="#presentes">Lista de Presentes</a></li>
+                <li class="nav-item"><a href="#info">Informações Importantes</a></li>
+            </ul>
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div id="mobile_menu">
+                <ul id="mobile_nav_list">
+                    <li class="nav-item"><a href="#home">Início</a></li>
+                    <li class="nav-item"><a href="#historia">Nossa História</a></li>
+                    <li class="nav-item"><a href="#presentes">Lista de Presentes</a></li>
+                    <li class="nav-item"><a href="#info">Informações Importantes</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            <div id="cta">
+                <h1 class="title" style="font-family: 'Great-vibes', sans-serif;">
+                    <span class="name">Lorena</span>
+                    <span class="amp">&</span>
+                    <span class="name">Rafael</span>
+                </h1>
+                <p class="description"> "O amor tudo sofre, tudo crê, tudo espera, tudo suporta. O amor nunca falha" <span class="verse-reference">(1 Coríntios 13:7-8)</span> </p>
+                <p class="date"> 16 de Outubro de 2027 <span class="local">Nova Andradina - Mato Grosso do SUL</span> </p>
+            </div>
+            <div id="banner"></div>
+        </section>
+
+        <section id='historia'>
+            <div id='cta'>
+                <h2 class='comeco'>As nossas promessas</h2>
+                <div class='card-promessas'>
+                    <p>Prometemos nos amar todos os dias, até mesmo nos momentos em que estivermos bravos um com o outro, porque o amor é uma escolha que faremos sempre.</p>
+                    <div class='linha'></div>
+                    <p>Prometemos que ninguém vai fugir, ninguém vai desistir e ninguém vai soltar a mão do outro quando a vida ficar difícil.</p>
+                    <div class='linha'></div>
+                    <p>Prometemos cuidar um do outro em todas as fases da vida, da juventude até a velhice, com carinho, paciência e companheirismo.</p>
+                    <div class='linha'></div>
+                    <p>Prometemos ser abrigo, apoio e porto seguro um do outro, nos dias felizes e também nos dias mais difíceis.</p>
+                    <div class='linha'></div>
+                    <p>E, se um dia a memória falhar, se o tempo apagar lembranças e um de nós esquecer quem é o outro, prometemos lembrar por nós dois, todos os dias, com o mesmo amor com que começamos essa história.</p>
+                    <div class='linha'></div>
+                    <p class='final'>Porque, acima de tudo, prometemos escolher um ao outro hoje, amanhã e em todos os dias da nossa vida.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="presentes">
+            <div class="presentes-header">
+                <h2 class="presente">Lista de Presentes</h2>
+                <p class="presentes-topo">Esta lista de presentes faz parte dos sonhos que estamos construindo juntos. É uma alegria imensa compartilhar com vocês este momento tão especial, cheio de amor e gratidão.</p>
+                <div id="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+            <div id="dishes">
+                <div class="dish">
+                    <img src="src/images/apare350.jpeg" alt="Aparelho de jantar">
+                    <h3>Aparelho de Jantar</h3>
+                    <p>R$ 350,00</p>
+                    <button class="add-cart" data-name="Aparelho de Jantar" data-price="350"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/bate600.jpeg" alt="Batedeira Planetaria">
+                    <h3>Batedeira Planetaria</h3>
+                    <p>R$ 600,00</p>
+                    <button class="add-cart" data-name="Batedeira Planetaria" data-price="600"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/cama-500.jpeg" alt="Jogo de Cama">
+                    <h3>Jogo de Cama</h3>
+                    <p>R$ 500,00</p>
+                    <button class="add-cart" data-name="Jogo de Cama" data-price="500"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/faque300.jpeg" alt="Jogo de Facas">
+                    <h3>Jogo de Facas</h3>
+                    <p>R$ 300,00</p>
+                    <button class="add-cart" data-name="Jogo de Facas" data-price="300"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/forno930.jpeg" alt="Forno">
+                    <h3>Forno</h3>
+                    <p>R$ 900,00</p>
+                    <button class="add-cart" data-name="Forno" data-price="900"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/forno1300.jpeg" alt="Fogão">
+                    <h3>Fogão de Indução</h3>
+                    <p>R$ 1.300,00</p>
+                    <button class="add-cart" data-name="Fogão" data-price="1300"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/geladeira-4000.jpeg" alt="Geladeira">
+                    <h3>Geladeira</h3>
+                    <p>R$ 3.500,00</p>
+                    <button class="add-cart" data-name="Geladeira" data-price="3500"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/liqport189.jpeg" alt="Liquitificador Portatio">
+                    <h3>Liquitificador Portatio</h3>
+                    <p>R$ 189,00</p>
+                    <button class="add-cart" data-name="Liquitificador Portatio" data-price="189"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/liqui250.jpeg" alt="Liquitificador">
+                    <h3>Liquitificador</h3>
+                    <p>R$ 250,00</p>
+                    <button class="add-cart" data-name="Liquitificador" data-price="250"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/micro800.jpeg" alt="Microondas">
+                    <h3>Microondas</h3>
+                    <p>R$ 700,00</p>
+                    <button class="add-cart" data-name="Microondas" data-price="700"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/mixer230.jpeg" alt="Mixer">
+                    <h3>Mixer</h3>
+                    <p>R$ 330,00</p>
+                    <button class="add-cart" data-name="Mixer" data-price="330"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/mult-450.jpeg" alt="Multiprocessador">
+                    <h3>Multiprocessador</h3>
+                    <p>R$ 450,00</p>
+                    <button class="add-cart" data-name="Multiprocessador" data-price="450"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/panela-550.jpeg" alt="Panela Eletrica">
+                    <h3>Panela Eletrica</h3>
+                    <p>R$ 550,00</p>
+                    <button class="add-cart" data-name="Panela Eletrica" data-price="550"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/purifi700.jpeg" alt="Purificador de agua">
+                    <h3>Purificador de agua</h3>
+                    <p>R$ 800,00</p>
+                    <button class="add-cart" data-name="Purificador de agua" data-price="800"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/taca200.jpeg" alt="Jogo de Taças">
+                    <h3>Jogo de Taças</h3>
+                    <p>R$ 230,00</p>
+                    <button class="add-cart" data-name="Jogo de Taças" data-price="230"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/toalhas-400.jpeg" alt="Jogo de Toalhas">
+                    <h3>Jogo de Toalhas</h3>
+                    <p>R$ 400,00</p>
+                    <button class="add-cart" data-name="Jogo de Toalhas" data-price="400"> Presentear </button>
+                </div>
+                <div class="dish">
+                    <img src="src/images/torradeira150.jpeg" alt="Torradeira">
+                    <h3>Torradeira</h3>
+                    <p>R$ 600,00</p>
+                    <button class="add-cart" data-name="Torradeira" data-price="600"> Presentear </button>
+                </div>
+            </div>
+        </section>
+
+        <section id='info'>
+            <div id='cta'>
+                <h2 class='comeco'>Informações Importantes</h2>
+                <div class='card-promessas'>
+                    <h3 class="info-subtitulo"><i class="fa-solid fa-church"></i> Local da Cerimônia</h3>
+                    <div class="hotel-card">
+                        <img src="src/images/igreja.png" alt="Igreja da cerimônia">
+                        <div class="hotel-info">
+                            <h4>Matriz Paróquia Santuário Imaculado Coração de Maria</h4>
+                            <p>R. Milton Modesto, 1143 - Centro, Nova Andradina - Mato Grosso do Sul</p>
+                            <a href="https://share.google/2xZKYaNKnUu5spJjT" target="_blank" rel="noopener noreferrer" class="hotel-link">
+                                <i class="fa-solid fa-location-dot"></i> Ver no mapa
+                            </a>
+                        </div>
+                    </div>
+                    <p class="info-obs">A cerimônia terá início às 15:30 no horário do Mato Grosso do Sul. Pedimos que cheguem com antecedência.</p>
+                    <div class='linha'></div>
+
+                    <h3 class="info-subtitulo"><i class="fa-solid fa-bed"></i> Hospedagem</h3>
+                    <p>Para quem vier de fora, deixamos uma sugestão de hotel na região:</p>
+                    <div class="hotel-card">
+                        <img src="src/images/hotel.png" alt="Hotel Vale do Ivinhema">
+                        <div class="hotel-info">
+                            <h4>Hotel Vale do Ivinhema</h4>
+                            <p>Rodovia MS-276, Km 11 - Batayporã - MS</p>
+                            <p>(67) 99601-5312</p>
+                            <a href="https://hotelvaledoivinhema.com.br/" target="_blank" rel="noopener noreferrer" class="hotel-link">
+                                <i class="fa-solid fa-globe"></i> Site do hotel
+                            </a>
+                        </div>
+                    </div>
+                    <div class='linha'></div>
+
+                    <h3 class="info-subtitulo"><i class="fa-solid fa-plane"></i> Como Chegar de Avião</h3>
+                    <p>Os aeroportos mais próximos de Nova Andradina são:</p>
+                    <ul class="hotel-lista">
+                        <li><strong>Aeroporto de Dourados - MS</strong> (o mais próximo)</li>
+                        <li><strong>Aeroporto de Presidente Prudente - SP</strong></li>
+                        <li><strong>Aeroporto de Campo Grande - MS</strong></li>
+                    </ul>
+                    <p class="info-obs">A partir de qualquer um dos três, é necessário seguir por rodovia até Nova Andradina. Recomendamos organizar o transporte com antecedência.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Seus presentes</h2>
+            <i class="fa-solid fa-xmark" id="close-cart"></i>
+        </div>
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+            <p>Total: <span id="cart-total">R$ 0,00</span></p>
+            <button id="checkout">Continuar</button>
+        </div>
+    </div>
+
+    <!-- MODAL DE PAGAMENTO -->
+    <div id="checkout-modal" class="hidden">
+        <div class="checkout-content">
+            <i class="fa-solid fa-xmark" id="close-checkout"></i>
+            <h2>Finalizar presente</h2>
+            <p>Valor total</p>
+            <h3 id="checkout-total">R$ 0,00</h3>
+
+            <form id="form-checkout">
+                <div>
+                    <label for="form-checkout__payerFirstName">Nome</label>
+                    <input id="form-checkout__payerFirstName" type="text" placeholder="Digite seu nome" required>
+                </div>
+                <div>
+                    <label for="form-checkout__payerLastName">Sobrenome</label>
+                    <input id="form-checkout__payerLastName" type="text" placeholder="Digite seu sobrenome" required>
+                </div>
+                <div>
+                    <label for="form-checkout__email">E-mail</label>
+                    <input id="form-checkout__email" type="email" placeholder="Digite seu e-mail" required>
+                </div>
+                <div>
+                    <label for="form-checkout__identificationNumber">CPF</label>
+                    <input id="form-checkout__identificationNumber" type="text" placeholder="Digite seu CPF" required>
+                </div>
+                <button type="submit" id="btn-gerar-pix">Gerar Pix</button>
+            </form>
+
+            <!-- RESULTADO DO PIX -->
+            <div id="pix-result" class="hidden">
+                <h3>Pagamento via Pix</h3>
+                <img id="pix-qrcode" alt="QR Code Pix">
+                <p>Escaneie o QR Code com o aplicativo do seu banco.</p>
+                <label for="pix-code">Pix Copia e Cola</label>
+                <textarea id="pix-code" readonly></textarea>
+                <button type="button" id="copy-pix">Copiar Pix</button>
+                <a id="pix-ticket" href="#" target="_blank" rel="noopener noreferrer">Abrir página de pagamento</a>
+            </div>
+
+            <p class="obrigado">Obrigada por fazer parte do nosso sonho 💛</p>
+        </div>
+    </div>
+
+    <!-- Scripts no final do body, na ordem correta -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.min.js" integrity="sha512-8LENNbXmzI/Gbj+OwXmqR6V4QaUAw0/porPzy1+dQoJqC0JPHedWoe0DDOTL2uHA5XXJyIsPtiMHH86pVlay6A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://sdk.mercadopago.com/js/v2"></script>
+    <script src="src/javascript/script.js"></script>
+</body>
+
+</html>

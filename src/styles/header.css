@@ -1,0 +1,82 @@
+header{
+    width:100%;
+    padding: 28px 4%
+}
+
+#navbar{
+    width:100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items:center;
+}
+
+#nav_logo{
+    font-size:24px;
+    justify-self: start;
+}
+
+#nav_list{
+    display: flex;
+    list-style: none;
+    gap:48px;
+    justify-self: center;
+}
+
+#mobile_btn{
+    display: none;
+    justify-self: end;
+}
+ .nav-item a{
+    text-decoration: none;
+    color: #1d1d1dad;
+    font-weight: 600;
+}
+
+.nav-item.active a{
+    color:#1d1d1dad;
+    border-bottom: 3px solid #C11C84;
+}
+
+#mobile_btn{
+    display: none;
+}
+
+#mobile_menu{
+    display: none;
+    grid-column: 1 / -1;
+}
+
+@media screen and (max-width:1170px) { 
+    #nav_list, 
+    #navbar .btn-default{
+        display: none;
+        
+    }
+
+    #mobile_btn{
+        display: block;
+       grid-column: 3;
+        margin-left: auto;
+        border:none;
+        background-color: transparent;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+    #mobile_menu.active{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #mobile_nav_list{
+        display:flex ;
+        flex-direction:column ;
+        gap:12px ;
+        margin:12px 0px ;
+    }
+    #mobile_nav_list .nav-item{
+        list-style: none;
+        text-align: center;
+    
+    }
+ }   
