@@ -81,16 +81,18 @@
 
 /* GRID DOS PRESENTES */
 #dishes {
+    width: 100%;
     max-width: 1400px;
     margin: 0 auto;
 
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 24px;
 }
 
 /* CARD */
 .dish {
+    min-width: 0;
     background: white;
     border-radius: 20px;
     padding: 15px;
@@ -147,7 +149,7 @@
 /* TABLET */
 @media (max-width: 1024px) {
     #dishes {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 
     #cart-icon {
@@ -162,11 +164,38 @@
     }
 
     #dishes {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .dish {
+        padding: 10px;
+        border-radius: 14px;
+    }
+
+    .dish img {
+        margin-bottom: 6px;
+    }
+
+    .dish h3 {
+        font-size: 13px;
+        line-height: 1.25;
+        margin-bottom: 6px;
+        overflow-wrap: anywhere;
+    }
+
+    .dish p {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .add-cart {
+        padding: 8px 4px;
+        font-size: 12px;
     }
 
     #cart-icon {
-        position:relative;
+        position: relative;
         top: 90px;
         right: 20px;
         z-index: 999;
