@@ -183,7 +183,7 @@
 /* Frase delicada */
 #info .prog-aviso {
     max-width: 620px;
-    margin: 34px auto 0;
+    margin: 30px auto;
     font-family: 'Cormorant Garamond', serif;
     font-weight: 600;
     font-size: 1.3rem;
@@ -206,5 +206,5 @@
     #info .prog-data { font-size: 1.15rem; }
     #info .prog-igreja { font-size: 1.2rem; }
     #info .prog-endereco { font-size: 1.05rem; }
-    #info .prog-aviso { font-size: 1.1rem; margin-top: 26px; }
+    #info .prog-aviso { font-size: 1.1rem; margin: 24px auto; }
 }
