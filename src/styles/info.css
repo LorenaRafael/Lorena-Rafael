@@ -167,6 +167,19 @@
     opacity: 0.9;
 }
 
+/* Segundo cartão (recepção) */
+#info .prog-card + .prog-card {
+    margin-top: 28px;
+}
+
+#info .prog-apos {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(1.2rem, 3vw, 1.7rem);
+    line-height: 1.3;
+    color: #fff;
+    margin: 10px 0 0;
+}
+
 /* Frase delicada */
 #info .prog-aviso {
     max-width: 620px;
