@@ -1,72 +1,143 @@
-#home{ 
-    min-height: 80vh; /* ocupa quase a tela toda */ 
-    display: flex; 
-    min-height:calc(100vh - 91px);
-    justify-content: center; 
-    align-items: center; 
-    padding-top: 60px; /* desce um pouco mais */ } 
-    /* Bloco do título + frase */ 
-    
-    
-        /* Nome do casal */ 
-        .title{ 
-            font-family: 'Cinzel Decorative', serif; 
-            font-size: 6rem; 
-            font-weight: 500; 
-            color: #000;
-            text-align: center;
-            margin-bottom: 20px; 
-            /* diminui espaço até a frase */ } 
-            .title .name, 
-            .title .amp{ 
-                display: inline; 
-            }
-        
-            @media screen and (max-width: 768px)
-            { 
-                .title{ 
-                    font-size: 4.2rem; 
-                    line-height: 1.1; 
-                } 
-                .title .name, 
-                .title .amp{ 
-                    display: block; 
-                    /* quebra em linhas */ } 
-                    .title .amp{ 
-                        font-size: 3rem; 
-                        /* & menor */ 
-                        margin: 8px 0; 
-                        /* espaço acima e abaixo */
-                     } }
+/* ===== HOME ===== */
+#home {
+    position: relative;
+    min-height: calc(100vh - 91px);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 60px;
+    overflow: hidden;
+}
 
-            .description{ 
-                font-family: 'Cinzel Decorative', serif; 
-                font-size: 1.2rem; 
-                line-height: 1.5; 
-                color: #2b2b2b; 
-                text-align: center;
-                margin: 0; } 
-            /* Referência bíblica embaixo */ 
-            .verse-reference{ 
-               font-family:'Great Vibes', serif;
-                display: block; 
-                margin-top: 5px; 
-                font-size: 1rem; 
-                text-align: center;
-                letter-spacing: 2px; }
+/* Bloco de texto à esquerda, acima da foto */
+#home #cta {
+    position: relative;
+    z-index: 2;
+    width: 50%;
+    padding: 0 5%;
+}
 
-            .date{
-                 font-family: 'Cinzel Decorative', serif; 
-                 font-size: 1.2rem; 
-                 line-height: 0.8; 
-                 color: #2b2b2b; 
-                 text-align: center;
-                 margin-top: 120px; /* distância grande do nome/frase */ }
-            
-             .local{ 
-                font-family: 'Cinzel Decorative', serif; 
-                display: block; 
-                margin-top: 10px; 
-                font-size: 1rem; 
-                text-align: center;
-                letter-spacing: 2px; }
+/* Foto à direita com degradê para o fundo */
+#banner {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 62%;
+    height: 100%;
+    z-index: 1;
+
+    background-image: url("../images/foto-casal.jpg");
+    background-size: cover;
+    background-position: 60% center;
+    background-repeat: no-repeat;
+
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 45%);
+    mask-image: linear-gradient(to right, transparent 0%, black 45%);
+}
+
+/* Nome do casal */
+.title {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(3rem, 5.5vw, 5.5rem);
+    font-weight: 500;
+    line-height: 1.1;
+    color: #000;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.title .name,
+.title .amp {
+    display: inline;
+}
+
+/* Frase */
+.description {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: #2b2b2b;
+    text-align: left;
+    margin: 0;
+}
+
+/* Referência bíblica */
+.verse-reference {
+    font-family: 'Great Vibes', serif;
+    display: block;
+    margin-top: 5px;
+    font-size: 1rem;
+    text-align: left;
+    letter-spacing: 2px;
+}
+
+/* Data */
+.date {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    color: #2b2b2b;
+    text-align: left;
+    margin-top: 60px;
+}
+
+.local {
+    font-family: 'Cinzel Decorative', serif;
+    display: block;
+    margin-top: 10px;
+    font-size: 1rem;
+    text-align: left;
+    letter-spacing: 2px;
+}
+
+/* ===== CELULAR ===== */
+@media screen and (max-width: 768px) {
+    #home {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+    }
+
+    #home #cta {
+        width: 100%;
+        padding: 20px 6% 0;
+        text-align: center;
+    }
+
+    .title {
+        font-size: 4.2rem;
+        text-align: center;
+    }
+
+    .title .name,
+    .title .amp {
+        display: block;
+    }
+
+    .title .amp {
+        font-size: 3rem;
+        margin: 8px 0;
+    }
+
+    .description,
+    .verse-reference,
+    .date,
+    .local {
+        text-align: center;
+    }
+
+    .date {
+        margin-top: 40px;
+    }
+
+    /* Foto embaixo, com degradê de cima para baixo */
+    #banner {
+        position: relative;
+        width: 100%;
+        height: 55vh;
+        margin-top: -20px;
+
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 40%);
+        mask-image: linear-gradient(to bottom, transparent 0%, black 40%);
+    }
+}
