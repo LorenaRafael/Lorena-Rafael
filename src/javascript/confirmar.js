@@ -1,5 +1,5 @@
 // Cole aqui a URL do Apps Script (termina em /exec) depois de publicá-lo.
-const URL_PLANILHA = "COLE_AQUI_A_URL_DO_APPS_SCRIPT";
+const URL_PLANILHA = "https://script.google.com/macros/s/AKfycbx2zz1VIaw431a8NLmMUGfu9wcbhe5oGqC0QD4EnxkyRw5ikSQKCKS5EdjAgzfwj4G_/exec";
 
 const form = document.getElementById("form-presenca");
 const lista = document.getElementById("lista-acompanhantes");
