@@ -179,25 +179,46 @@
     text-align: right;
 }
 
-/* ===== CELULAR ===== */
+/* ===== CELULAR: foto e frase lado a lado ===== */
 @media (max-width: 768px) {
+    .promessas-titulo {
+        font-size: 3.2rem;
+    }
+
     .promessa-topo,
     .promessa-final {
-        font-size: 1.2rem;
+        font-size: 1.1rem;
+        padding: 0 4px;
+    }
+
+    .promessa-final {
+        margin-top: 36px;
     }
 
     .promessa-linha {
-        grid-template-columns: 1fr;
-        gap: 18px;
-        margin-top: 34px;
+        grid-template-columns: 1fr 1fr;
+        gap: 4vw;
+        margin-top: 24px;
     }
 
-    .promessa-texto,
+    .promessa-linha img {
+        aspect-ratio: 4 / 5;
+        border-radius: 8px;
+    }
+
+    .promessa-texto {
+        padding-left: 3vw;
+        font-size: 3.5vw;
+        line-height: 1.45;
+        text-align: left;
+    }
+
     .promessa-linha.inverso .promessa-texto {
-        order: 0;
-        padding: 0 8px;
-        border: none;
-        font-size: 1.2rem;
-        text-align: center;
+        order: -1;
+        padding-left: 0;
+        padding-right: 3vw;
+        border-left: none;
+        border-right: 1px solid #d7c7ad;
+        text-align: right;
     }
 }
