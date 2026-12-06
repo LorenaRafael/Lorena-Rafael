@@ -222,3 +222,37 @@
         text-align: right;
     }
 }
+/* ===== TRAVA A LARGURA (evita a página ir para o lado no celular) ===== */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ===== ESPAÇO ENTRE PROMESSAS E PRESENTES ===== */
+#historia {
+    min-height: auto;
+    padding: 70px 20px 20px;
+}
+
+#presentes {
+    min-height: auto;
+    padding: 40px 5% 80px;
+}
+
+@media (max-width: 768px) {
+    #historia {
+        padding: 50px 16px 10px;
+    }
+
+    #presentes {
+        padding: 20px 4% 60px;
+    }
+}
