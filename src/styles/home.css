@@ -38,12 +38,15 @@ header {
     background-repeat: no-repeat;
 }
 
-/* Nome dos noivos centralizado */
+/* Bloco central: nome, data e contagem */
 #home #cta {
     position: relative;
     z-index: 2;
     width: 100%;
     padding: 0 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
 }
 
@@ -63,15 +66,68 @@ header {
     display: inline;
 }
 
-/* Esconde o restante (frase, data e local) */
+/* Data */
+#home .date {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(1.1rem, 2vw, 1.8rem);
+    line-height: 1.4;
+    color: #fff;
+    text-align: center;
+    letter-spacing: 2px;
+    margin: 22px 0 0 0;
+    padding: 0;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Esconde frase, referência e local */
 #home .description,
 #home .verse-reference,
-#home .date,
 #home .local {
     display: none;
 }
 
-/* ===== CELULAR (título) ===== */
+/* Contagem regressiva */
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: clamp(10px, 1.6vw, 22px);
+    margin-top: 36px;
+}
+
+.cd-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: clamp(80px, 9vw, 120px);
+    padding: 16px 12px;
+
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 16px;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+.cd-box span {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(1.6rem, 3.2vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #fff;
+}
+
+.cd-box small {
+    margin-top: 6px;
+    font-family: 'Cinzel Decorative', serif;
+    font-size: clamp(0.6rem, 0.9vw, 0.85rem);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ===== CELULAR (home) ===== */
 @media screen and (max-width: 768px) {
     #home .title {
         font-size: 15vw;
@@ -86,6 +142,33 @@ header {
     #home .title .amp {
         font-size: 10vw;
         margin: 1vw 0;
+    }
+
+    #home .date {
+        font-size: 4.2vw;
+        letter-spacing: 1px;
+        margin-top: 18px;
+    }
+
+    #countdown {
+        gap: 2.2vw;
+        margin-top: 24px;
+    }
+
+    .cd-box {
+        min-width: 0;
+        width: 20vw;
+        padding: 3vw 1vw;
+        border-radius: 12px;
+    }
+
+    .cd-box span {
+        font-size: 6.2vw;
+    }
+
+    .cd-box small {
+        font-size: 2.3vw;
+        letter-spacing: 1px;
     }
 }
 
