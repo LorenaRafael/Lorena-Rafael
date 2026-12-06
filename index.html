@@ -14,6 +14,32 @@
     <link rel="stylesheet" href="src/styles/info.css">
     <title>Lorena&Rafael</title>
     <style>
+<script>
+    (function () {
+        // 16/10/2027, 15h no horário de Mato Grosso do Sul (UTC-4)
+        var alvo = new Date('2027-10-16T15:00:00-04:00').getTime();
+        var elDias = document.getElementById('cd-dias');
+        var elHoras = document.getElementById('cd-horas');
+        var elMin = document.getElementById('cd-min');
+        var elSeg = document.getElementById('cd-seg');
+        if (!elDias) return;
+
+        function dois(n) { return String(n).padStart(2, '0'); }
+
+        function atualizar() {
+            var diff = alvo - Date.now();
+            if (diff < 0) diff = 0;
+            elDias.textContent = Math.floor(diff / 86400000);
+            elHoras.textContent = dois(Math.floor(diff % 86400000 / 3600000));
+            elMin.textContent = dois(Math.floor(diff % 3600000 / 60000));
+            elSeg.textContent = dois(Math.floor(diff % 60000 / 1000));
+        }
+
+        atualizar();
+        setInterval(atualizar, 1000);
+    })();
+</script>
+        
         body {
             background-image:
                 linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
@@ -61,6 +87,12 @@
                 </h1>
                 <p class="description"> "O amor tudo sofre, tudo crê, tudo espera, tudo suporta. O amor nunca falha" <span class="verse-reference">(1 Coríntios 13:7-8)</span> </p>
                 <p class="date"> 16 de Outubro de 2027 <span class="local">Nova Andradina - Mato Grosso do SUL</span> </p>
+                <div id="countdown">
+    <div class="cd-box"><span id="cd-dias">000</span><small>Dias</small></div>
+    <div class="cd-box"><span id="cd-horas">00</span><small>Horas</small></div>
+    <div class="cd-box"><span id="cd-min">00</span><small>Minutos</small></div>
+    <div class="cd-box"><span id="cd-seg">00</span><small>Segundos</small></div>
+</div>
             </div>
             <div id="banner"></div>
         </section>
