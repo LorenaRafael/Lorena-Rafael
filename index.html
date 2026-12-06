@@ -4,42 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/styles/styles.css">
     <link rel="stylesheet" href="src/styles/header.css">
     <link rel="stylesheet" href="src/styles/home.css">
     <link rel="stylesheet" href="src/styles/presentes.css">
     <link rel="stylesheet" href="src/styles/historia.css">
-    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/styles/info.css">
     <title>Lorena&Rafael</title>
     <style>
-<script>
-    (function () {
-        // 16/10/2027, 15h no horário de Mato Grosso do Sul (UTC-4)
-        var alvo = new Date('2027-10-16T15:00:00-04:00').getTime();
-        var elDias = document.getElementById('cd-dias');
-        var elHoras = document.getElementById('cd-horas');
-        var elMin = document.getElementById('cd-min');
-        var elSeg = document.getElementById('cd-seg');
-        if (!elDias) return;
-
-        function dois(n) { return String(n).padStart(2, '0'); }
-
-        function atualizar() {
-            var diff = alvo - Date.now();
-            if (diff < 0) diff = 0;
-            elDias.textContent = Math.floor(diff / 86400000);
-            elHoras.textContent = dois(Math.floor(diff % 86400000 / 3600000));
-            elMin.textContent = dois(Math.floor(diff % 3600000 / 60000));
-            elSeg.textContent = dois(Math.floor(diff % 60000 / 1000));
-        }
-
-        atualizar();
-        setInterval(atualizar, 1000);
-    })();
-</script>
-        
         body {
             background-image:
                 linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
@@ -88,46 +63,46 @@
                 <p class="description"> "O amor tudo sofre, tudo crê, tudo espera, tudo suporta. O amor nunca falha" <span class="verse-reference">(1 Coríntios 13:7-8)</span> </p>
                 <p class="date"> 16 de Outubro de 2027 <span class="local">Nova Andradina - Mato Grosso do SUL</span> </p>
                 <div id="countdown">
-    <div class="cd-box"><span id="cd-dias">000</span><small>Dias</small></div>
-    <div class="cd-box"><span id="cd-horas">00</span><small>Horas</small></div>
-    <div class="cd-box"><span id="cd-min">00</span><small>Minutos</small></div>
-    <div class="cd-box"><span id="cd-seg">00</span><small>Segundos</small></div>
-</div>
+                    <div class="cd-box"><span id="cd-dias">000</span><small>Dias</small></div>
+                    <div class="cd-box"><span id="cd-horas">00</span><small>Horas</small></div>
+                    <div class="cd-box"><span id="cd-min">00</span><small>Minutos</small></div>
+                    <div class="cd-box"><span id="cd-seg">00</span><small>Segundos</small></div>
+                </div>
             </div>
             <div id="banner"></div>
         </section>
 
         <section id="historia">
-    <div class="promessas">
-        <h2 class="promessas-titulo">As nossas promessas</h2>
-        <div class="ornamento"><span>✦</span></div>
+            <div class="promessas">
+                <h2 class="promessas-titulo">As nossas promessas</h2>
+                <div class="ornamento"><span>✦</span></div>
 
-        <p class="promessa-topo">Prometemos nos amar todos os dias, até mesmo nos momentos em que estivermos bravos um com o outro, porque o amor é uma escolha que faremos sempre.</p>
+                <p class="promessa-topo">Prometemos nos amar todos os dias, até mesmo nos momentos em que estivermos bravos um com o outro, porque o amor é uma escolha que faremos sempre.</p>
 
-        <div class="promessa-linha">
-            <img src="src/images/promessa-1.jpeg" alt="Lorena e Rafael">
-            <p class="promessa-texto">Prometemos que ninguém vai fugir, ninguém vai desistir e ninguém vai soltar a mão do outro quando a vida ficar difícil.</p>
-        </div>
+                <div class="promessa-linha">
+                    <img src="src/images/promessa-1.jpeg" alt="Lorena e Rafael">
+                    <p class="promessa-texto">Prometemos que ninguém vai fugir, ninguém vai desistir e ninguém vai soltar a mão do outro quando a vida ficar difícil.</p>
+                </div>
 
-        <div class="promessa-linha inverso">
-            <img src="src/images/promessa-2.jpeg" alt="Lorena e Rafael">
-            <p class="promessa-texto">Prometemos cuidar um do outro em todas as fases da vida, da juventude até a velhice, com carinho, paciência e companheirismo.</p>
-        </div>
+                <div class="promessa-linha inverso">
+                    <img src="src/images/promessa-2.jpeg" alt="Lorena e Rafael">
+                    <p class="promessa-texto">Prometemos cuidar um do outro em todas as fases da vida, da juventude até a velhice, com carinho, paciência e companheirismo.</p>
+                </div>
 
-        <div class="promessa-linha">
-            <img src="src/images/promessa-3.jpeg" alt="Lorena e Rafael">
-            <p class="promessa-texto">Prometemos ser abrigo, apoio e porto seguro um do outro, nos dias felizes e também nos dias mais difíceis.</p>
-        </div>
+                <div class="promessa-linha">
+                    <img src="src/images/promessa-3.jpeg" alt="Lorena e Rafael">
+                    <p class="promessa-texto">Prometemos ser abrigo, apoio e porto seguro um do outro, nos dias felizes e também nos dias mais difíceis.</p>
+                </div>
 
-        <div class="promessa-linha inverso">
-            <img src="src/images/promessa-4.jpeg" alt="Lorena e Rafael">
-            <p class="promessa-texto">E, se um dia a memória falhar, se o tempo apagar lembranças e um de nós esquecer quem é o outro, prometemos lembrar por nós dois, todos os dias, com o mesmo amor com que começamos essa história.</p>
-        </div>
+                <div class="promessa-linha inverso">
+                    <img src="src/images/promessa-4.jpeg" alt="Lorena e Rafael">
+                    <p class="promessa-texto">E, se um dia a memória falhar, se o tempo apagar lembranças e um de nós esquecer quem é o outro, prometemos lembrar por nós dois, todos os dias, com o mesmo amor com que começamos essa história.</p>
+                </div>
 
-        <p class="promessa-final">Porque, acima de tudo, prometemos escolher um ao outro hoje, amanhã e em todos os dias da nossa vida.</p>
-        <div class="ornamento"><span>✦</span></div>
-    </div>
-</section>
+                <p class="promessa-final">Porque, acima de tudo, prometemos escolher um ao outro hoje, amanhã e em todos os dias da nossa vida.</p>
+                <div class="ornamento"><span>✦</span></div>
+            </div>
+        </section>
 
         <section id="presentes">
             <div class="presentes-header">
@@ -138,7 +113,7 @@
                     <span id="cart-count">0</span>
                 </div>
             </div>
-               <div id="dishes">
+            <div id="dishes">
                 <div class="dish">
                     <img src="src/images/apare350.jpeg" alt="Aparelho de Jantar">
                     <h3>Aparelho de Jantar</h3>
@@ -433,6 +408,34 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.min.js" integrity="sha512-8LENNbXmzI/Gbj+OwXmqR6V4QaUAw0/porPzy1+dQoJqC0JPHedWoe0DDOTL2uHA5XXJyIsPtiMHH86pVlay6A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script src="https://sdk.mercadopago.com/js/v2"></script>
     <script src="src/javascript/script.js"></script>
+
+    <!-- Contagem regressiva -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // 16/10/2027, 15h no horário de Mato Grosso do Sul (UTC-4)
+            var alvo = new Date('2027-10-16T15:00:00-04:00').getTime();
+
+            var elDias = document.getElementById('cd-dias');
+            var elHoras = document.getElementById('cd-horas');
+            var elMin = document.getElementById('cd-min');
+            var elSeg = document.getElementById('cd-seg');
+            if (!elDias || !elHoras || !elMin || !elSeg) return;
+
+            function dois(n) { return String(n).padStart(2, '0'); }
+
+            function atualizar() {
+                var diff = alvo - Date.now();
+                if (diff < 0) diff = 0;
+                elDias.textContent = Math.floor(diff / 86400000);
+                elHoras.textContent = dois(Math.floor((diff % 86400000) / 3600000));
+                elMin.textContent = dois(Math.floor((diff % 3600000) / 60000));
+                elSeg.textContent = dois(Math.floor((diff % 60000) / 1000));
+            }
+
+            atualizar();
+            setInterval(atualizar, 1000);
+        });
+    </script>
 </body>
 
 </html>
