@@ -26,7 +26,7 @@
     height: 100%;
     z-index: 1;
 
-    background-image: url("src/images/foto-casal.jpeg");
+    background-image: url("../images/foto-casal.jpeg");
     background-size: cover;
     background-position: 60% center;
     background-repeat: no-repeat;
