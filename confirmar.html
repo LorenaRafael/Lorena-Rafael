@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/styles/confirmar.css">
+    <title>Confirmar presença | Lorena&Rafael</title>
+</head>
+
+<body>
+    <main class="conf-pagina">
+        <div class="conf-card">
+            <a href="index.html#fim" class="conf-voltar"><i class="fa-solid fa-arrow-left"></i> Voltar ao site</a>
+
+            <h1 class="conf-titulo">Confirmar presença</h1>
+            <div class="conf-ornamento"><span>✦</span></div>
+            <p class="conf-intro">Lorena e Rafael vão ficar muito felizes com a sua presença. Preencha o seu nome e o de quem for com você.</p>
+
+            <form id="form-presenca" novalidate>
+                <div class="conf-campo">
+                    <label for="nome">Seu nome completo</label>
+                    <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Digite seu nome" required>
+                </div>
+
+                <fieldset class="conf-campo">
+                    <legend>Acompanhantes</legend>
+                    <p class="conf-dica">Não vai com ninguém? Pode deixar em branco.</p>
+                    <div id="lista-acompanhantes"></div>
+                    <button type="button" id="add-acompanhante" class="conf-add">
+                        <i class="fa-solid fa-plus"></i> Adicionar acompanhante
+                    </button>
+                </fieldset>
+
+                <p id="conf-erro" class="conf-erro" role="alert" hidden></p>
+
+                <button type="submit" id="btn-enviar" class="conf-enviar">Confirmar presença</button>
+            </form>
+
+            <div id="conf-sucesso" class="conf-sucesso" hidden>
+                <i class="fa-solid fa-heart"></i>
+                <h2>Presença confirmada!</h2>
+                <p id="conf-resumo"></p>
+                <a href="index.html" class="conf-enviar">Voltar ao site</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="src/javascript/confirmar.js"></script>
+</body>
+
+</html>
