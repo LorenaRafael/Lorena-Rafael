@@ -101,63 +101,80 @@ header {
     text-align: left;
 }
 
-/* ===== CELULAR ===== */
+/* ===== CELULAR: mesmo layout do computador, em menor ===== */
 @media screen and (max-width: 768px) {
     #home {
-        flex-direction: column;
-        align-items: stretch;
+        flex-direction: row;
+        align-items: center;
         justify-content: flex-start;
-        min-height: auto;
-        margin-top: 0;
-        padding-top: 100px;
+        min-height: 620px;
+        margin-top: -91px;
+        padding-top: 91px;
     }
 
     #home #cta {
-        width: 100%;
-        padding: 10px 6% 0;
+        width: 62%;
+        padding: 0 0 0 5%;
+    }
+
+    /* Foto à direita, com degradê para o fundo */
+    #home #banner {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 80%;
+        height: 100%;
+        aspect-ratio: auto;
+        margin-top: 0;
+
+        background-size: cover;
+        background-position: 45% center;
+
+        -webkit-mask-image: linear-gradient(to right, transparent 0%, black 50%);
+        mask-image: linear-gradient(to right, transparent 0%, black 50%);
     }
 
     #home .title {
-        font-size: 3.6rem;
-        text-align: center;
+        font-size: 8.5vw;
+        line-height: 1.1;
+        text-align: left;
+        text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
     }
 
+    /* "Lorena &" na primeira linha e "Rafael" na segunda, como no computador */
     #home .title .name,
     #home .title .amp {
-        display: block;
+        display: inline;
     }
 
     #home .title .amp {
-        font-size: 2.4rem;
-        margin: 4px 0;
-    }
-
-    #home .description,
-    #home .verse-reference,
-    #home .date,
-    #home .local {
-        text-align: center;
+        font-size: inherit;
+        margin: 0;
     }
 
     #home .description {
-        font-size: 1rem;
+        font-size: 3.4vw;
+        line-height: 1.5;
+        text-align: left;
+        text-shadow: 0 0 6px rgba(255, 255, 255, 0.9);
+    }
+
+    #home .verse-reference {
+        font-size: 3.2vw;
+        text-align: left;
     }
 
     #home .date {
-        margin-top: 30px;
+        font-size: 3.4vw;
+        margin-top: 35px;
+        text-align: left;
+        text-shadow: 0 0 6px rgba(255, 255, 255, 0.9);
     }
 
-    /* Foto inteira embaixo (sem zoom), com degradê no topo */
-    #home #banner {
-        position: relative;
-        width: 100%;
-        height: auto;
-        aspect-ratio: 3 / 2;
-        margin-top: 10px;
-        background-size: cover;
-        background-position: center;
-
-        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 35%);
-        mask-image: linear-gradient(to bottom, transparent 0%, black 35%);
+    #home .local {
+        font-size: 3vw;
+        letter-spacing: 1px;
+        text-align: left;
+        text-shadow: 0 0 6px rgba(255, 255, 255, 0.9);
     }
 }
