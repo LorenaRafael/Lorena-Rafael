@@ -76,6 +76,26 @@
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
 }
 
+/* Botão de confirmar presença */
+#fim .fim-botao {
+    display: inline-block;
+    margin-top: 36px;
+    padding: 14px 36px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #e3c9a0;
+    background: rgba(0, 0, 0, 0.25);
+    transition: background 0.2s, color 0.2s;
+}
+
+#fim .fim-botao:hover {
+    background: #e3c9a0;
+    color: #3b3128;
+}
+
 /* ===== CELULAR ===== */
 @media screen and (max-width: 768px) {
     #fim {
