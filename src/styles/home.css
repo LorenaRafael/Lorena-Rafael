@@ -71,7 +71,7 @@ header {
     display: none;
 }
 
-/* ===== CELULAR ===== */
+/* ===== CELULAR (título) ===== */
 @media screen and (max-width: 768px) {
     #home .title {
         font-size: 15vw;
@@ -86,5 +86,69 @@ header {
     #home .title .amp {
         font-size: 10vw;
         margin: 1vw 0;
+    }
+}
+
+/* ===== MENU SOBRE A FOTO ===== */
+
+/* Logo, links e botão em branco */
+header #navbar #nav_logo,
+header #navbar #nav_list .nav-item a,
+header #navbar #mobile_btn,
+header #navbar #mobile_btn i {
+    color: #fff !important;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+header #navbar #nav_list .nav-item a:hover {
+    color: #f1d6b8 !important;
+}
+
+/* Menu transparente, sem faixa por cima da foto */
+header #navbar {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* ===== MENU DO CELULAR (mesmo breakpoint do header.css) ===== */
+@media screen and (max-width: 1170px) {
+
+    /* Painel que abre por cima da foto, logo abaixo do menu */
+    header #mobile_menu.active {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 8px 0 16px;
+        background: rgba(0, 0, 0, 0.75);
+        -webkit-backdrop-filter: blur(8px);
+        backdrop-filter: blur(8px);
+        z-index: 20;
+    }
+
+    header #mobile_nav_list {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        gap: 0;
+        list-style: none;
+    }
+
+    header #mobile_nav_list .nav-item {
+        width: 100%;
+    }
+
+    header #mobile_nav_list .nav-item a {
+        display: block;
+        padding: 14px 20px;
+        font-size: 1rem;
+        letter-spacing: 1px;
+        color: #fff !important;
+        text-shadow: none;
+    }
+
+    header #mobile_nav_list .nav-item a:active {
+        background: rgba(255, 255, 255, 0.12);
     }
 }
