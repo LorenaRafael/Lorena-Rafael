@@ -82,3 +82,122 @@
         margin: 22px auto;
     }
 }
+
+/* ===== PROMESSAS (NOVO LAYOUT) ===== */
+.promessas {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.promessas-titulo {
+    font-family: 'Pinyon Script', cursive;
+    font-weight: 400;
+    font-size: clamp(3rem, 7vw, 5rem);
+    line-height: 1.1;
+    color: #2b2b2b;
+    text-align: center;
+    margin: 0 0 10px;
+}
+
+/* Linha com losango */
+.ornamento {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: min(320px, 70%);
+    margin: 10px auto 28px;
+    color: #c9a97a;
+}
+
+.ornamento::before,
+.ornamento::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #d7c7ad;
+}
+
+/* Primeira e última promessa, centralizadas */
+.promessa-topo,
+.promessa-final {
+    max-width: 700px;
+    margin: 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: #3f3426;
+    text-align: center;
+}
+
+.promessa-final {
+    margin-top: 56px;
+    margin-bottom: 20px;
+}
+
+/* Linhas com foto e frase */
+.promessa-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+    width: 100%;
+    margin-top: 44px;
+}
+
+.promessa-linha img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.promessa-texto {
+    margin: 0;
+    padding-left: 32px;
+    border-left: 1px solid #d7c7ad;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.4rem;
+    line-height: 1.6;
+    color: #3f3426;
+    text-align: left;
+}
+
+/* Linhas invertidas: frase à esquerda, foto à direita */
+.promessa-linha.inverso .promessa-texto {
+    order: -1;
+    padding-left: 0;
+    padding-right: 32px;
+    border-left: none;
+    border-right: 1px solid #d7c7ad;
+    text-align: right;
+}
+
+/* ===== CELULAR ===== */
+@media (max-width: 768px) {
+    .promessa-topo,
+    .promessa-final {
+        font-size: 1.2rem;
+    }
+
+    .promessa-linha {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 34px;
+    }
+
+    .promessa-texto,
+    .promessa-linha.inverso .promessa-texto {
+        order: 0;
+        padding: 0 8px;
+        border: none;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+}
