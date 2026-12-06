@@ -18,12 +18,14 @@
 }
 
 /* Foto à direita com degradê para o fundo */
-#banner {
+#home #banner {
+    display: block;
     position: absolute;
     top: 0;
     right: 0;
     width: 62%;
     height: 100%;
+    min-height: 100%;
     z-index: 1;
 
     background-image: url("../images/foto-casal.jpeg");
@@ -34,6 +36,7 @@
     -webkit-mask-image: linear-gradient(to right, transparent 0%, black 45%);
     mask-image: linear-gradient(to right, transparent 0%, black 45%);
 }
+
 
 /* Nome do casal */
 .title {
@@ -72,22 +75,18 @@
 }
 
 /* Data */
-.date {
-    font-family: 'Cinzel Decorative', serif;
-    font-size: 1.2rem;
-    line-height: 1.4;
-    color: #2b2b2b;
+#home .date {
+    margin: 60px 0 0 0;
+    padding: 0;
+    width: 100%;
     text-align: left;
-    margin-top: 60px;
-}
+} 
 
-.local {
-    font-family: 'Cinzel Decorative', serif;
-    display: block;
-    margin-top: 10px;
-    font-size: 1rem;
+
+#home .local {
+    margin: 10px 0 0 0;
+    padding: 0;
     text-align: left;
-    letter-spacing: 2px;
 }
 
 /* ===== CELULAR ===== */
