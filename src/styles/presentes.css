@@ -19,21 +19,23 @@
 
 /* TÍTULO */
 .presente {
-    font-family: 'Cinzel Decorative', serif;
-    font-size: 3rem;
-    color: #2b2b2b;
-    margin-bottom: 20px;
-    text-align: center;
+    font-family: 'Pinyon Script', cursive;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    line-height: 1.2;
 }
 
 /* TEXTO DESCRITIVO */
 .presentes-topo h2,
 .presentes-topo p {
-    font-size: 1.0rem;
-    line-height: 0.5;
-    color: #444;
-    max-width: 700px;
-    margin-bottom: 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: clamp(1.15rem, 2.2vw, 1.4rem);
+    line-height: 1.5;
 }
 
 /* CARRINHO */
