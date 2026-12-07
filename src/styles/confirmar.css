@@ -228,3 +228,29 @@ a:focus-visible {
         padding: 30px 20px;
     }
 }
+/* Aviso de entrada */
+.conf-aviso {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    text-align: left;
+    margin: 0 0 22px;
+    padding: 14px 16px;
+    border: 1px solid #e3c9a0;
+    border-left: 4px solid #c9a56b;
+    border-radius: 4px;
+    background: #faf3e6;
+    color: #3b3128;
+}
+
+.conf-aviso i {
+    margin-top: 3px;
+    font-size: 1.3rem;
+    color: #8a6d3b;
+}
+
+.conf-aviso p {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.45;
+}
