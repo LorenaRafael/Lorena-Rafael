@@ -9,7 +9,7 @@
 }
 
 /* CABEÇALHO */
-.presentes-topo {
+.presentes-header {
     position: relative;
     text-align: center;
     max-width: 800px;
@@ -18,24 +18,25 @@
 }
 
 /* TÍTULO */
-.presente {
+.presentes-header .presente {
     font-family: 'Pinyon Script', cursive;
     font-weight: 400;
     text-transform: none;
     letter-spacing: normal;
     font-size: clamp(2.8rem, 6vw, 4.5rem);
     line-height: 1.2;
+    margin: 0 0 16px;
 }
 
 /* TEXTO DESCRITIVO */
-.presentes-topo h2,
-.presentes-topo p {
+.presentes-header .presentes-topo {
     font-family: 'Cormorant Garamond', serif;
     font-weight: 600;
     text-transform: none;
     letter-spacing: normal;
     font-size: clamp(1.15rem, 2.2vw, 1.4rem);
     line-height: 1.5;
+    margin: 0;
 }
 
 /* CARRINHO */
@@ -161,7 +162,7 @@
 
 /* CELULAR */
 @media (max-width: 768px) {
-    .presente {
+    .presentes-header .presente {
         font-size: 2.2rem;
     }
 
@@ -198,8 +199,9 @@
 
     #cart-icon {
         position: relative;
-        top: 90px;
-        right: 20px;
+        top: 0;
+        right: 0;
+        margin: 20px auto 0;
         z-index: 999;
     }
 }
